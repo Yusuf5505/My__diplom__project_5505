@@ -1,0 +1,217 @@
+.contact-info-section {
+    padding: 40px 0;
+    background-color: #f7f9f7;
+}
+
+.contact-info-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-info-header h2 {
+    font-size: 28px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.contact-info-btn {
+    background-color: #1a56db;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-info-btn:hover {
+    background-color: #143fa6;
+    transform: translateY(-4px);
+}
+
+.contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.contact-info-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.ci-icon-box {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #1a56db;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.ci-icon-box img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.ci-icon-box.small {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 0;
+}
+
+.ci-icon-box.small img {
+    width: 16px;
+    height: 16px;
+}
+
+.contact-info-card h3 {
+    font-size: 16px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin: 0 0 8px 0;
+}
+
+.ci-link {
+    display: block;
+    font-size: 15px;
+    color: #333;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.ci-link:hover {
+    color: #1a56db;
+}
+
+.ci-text {
+    font-size: 14px;
+    color: #555;
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    margin: 0 0 4px 0;
+}
+
+.messengers-card {
+    justify-content: center;
+    gap: 15px;
+}
+
+.ci-messenger {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.ci-messenger:hover {
+    color: #1a56db;
+}
+
+.contact-info-image {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    max-height: 220px;
+}
+
+.contact-info-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.ci-image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.ci-image-overlay span {
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+.ci-image-overlay strong {
+    font-size: 18px;
+    font-weight: bold;
+}
+.contact-info-image {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    max-height: 220px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.contact-info-image:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08); 
+}
+
+@media (max-width: 1100px) {
+  .contact-info-section {
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+
+  .contact-info-grid {
+    gap: 15px; 
+  }
+
+  .contact-info-card {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-info-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: 1fr; 
+  }
+  
+
+  .contact-info-image {
+    min-height: 250px;
+  }
+}

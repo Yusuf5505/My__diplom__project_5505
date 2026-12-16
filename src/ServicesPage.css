@@ -1,0 +1,18 @@
+.services-page {
+    padding-top: 60px;
+    background-color: #f7f9f7;
+    min-height: 80vh;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 36px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.services-page .prices-section {
+    padding-top: 0;
+}

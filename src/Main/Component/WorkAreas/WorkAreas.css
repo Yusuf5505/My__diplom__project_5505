@@ -1,0 +1,132 @@
+.work-areas-section {
+    padding: 60px 0;
+    background-color: #f7f9f7;
+}
+
+.work-areas-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.work-areas-left {
+    flex: 0 0 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.work-areas-title-box {
+    background-color: #eff6ff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.work-areas-title-box h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    line-height: 1.3;
+    font-weight: bold;
+}
+
+.work-areas-btn {
+    background-color: #1a56db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 18px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+}
+
+.work-areas-btn:hover {
+    background-color: #143fa6;
+}
+
+.work-areas-right {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px 15px;
+}
+
+.city-name {
+    display: inline-block;
+    font-size: 15px;
+    color: #555;
+    font-family: Arial, sans-serif;
+    padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.city-name:hover {
+    color: #1a56db;
+    border-bottom-color: #1a56db;
+}
+@media (max-width: 1100px) {
+  .work-areas-section {
+    /* Добавляем отступы по бокам для всей секции */
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+
+  .work-areas-container {
+    /* Уменьшаем расстояние между левой и правой частью */
+    gap: 30px;
+  }
+
+  .work-areas-left {
+    /* Немного уменьшаем ширину левой колонки */
+    flex: 0 0 280px; 
+  }
+
+  .work-areas-title-box h2 {
+    font-size: 20px; /* Уменьшаем заголовок */
+  }
+
+  .work-areas-right {
+    /* Перестраиваем сетку городов с 4 колонок на 3, чтобы было просторнее */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px 10px;
+  }
+  
+  .city-name {
+    font-size: 14px; /* Чуть уменьшаем шрифт городов */
+  }
+}
+
+@media (max-width: 768px) {
+  .work-areas-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .work-areas-container {
+    flex-direction: column;
+  }
+
+  .work-areas-left {
+    flex: auto;
+    width: 100%;
+  }
+
+  .work-areas-right {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}

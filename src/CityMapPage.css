@@ -1,0 +1,57 @@
+.city-map-section {
+    padding: 60px 0;
+    background-color: #f7f9f7;
+}
+
+.city-map-title {
+    font-size: 36px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.city-map-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Расстояние между буквами */
+}
+
+.city-letter {
+    font-size: 28px;
+    color: #222;
+    font-family: Arial, sans-serif;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+
+.city-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+    gap: 10px 20px;
+    list-style-type: disc; /* Стандартные точки */
+    padding-left: 20px; /* Отступ для точек */
+    margin: 0;
+}
+
+.city-list li {
+    font-size: 15px;
+    color: #444;
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+    .city-list {
+        grid-template-columns: repeat(2, 1fr); /* 2 колонки на планшетах */
+    }
+}
+
+@media (max-width: 600px) {
+    .city-list {
+        grid-template-columns: 1fr; 
+    }
+    .city-map-title {
+        font-size: 28px;
+    }
+}

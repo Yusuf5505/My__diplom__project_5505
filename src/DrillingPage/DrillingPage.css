@@ -1,0 +1,296 @@
+.drilling-page {
+    background-color: #f7f9f7;
+}
+
+/* --- ГЛАВНЫЙ ЭКРАН --- */
+.drilling-hero {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0 120px 0; 
+    color: #ffffff;
+}
+
+.drilling-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.drilling-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.drilling-content h1 {
+    font-size: 34px;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.drilling-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+.drilling-price {
+    font-size: 18px !important;
+    font-weight: bold;
+    margin-bottom: 30px !important;
+}
+
+.drilling-messengers {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.drilling-icon-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    transition: opacity 0.3s ease;
+}
+
+.drilling-icon-link:hover {
+    opacity: 0.8;
+}
+
+.drilling-icon-link img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.drilling-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.drill-btn-light, 
+.drill-btn-dark {
+    width: 400px;
+    max-width: 100%;
+    padding: 15px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.drill-btn-light { background-color: #2563eb; }
+.drill-btn-light:hover { background-color: #1d4ed8; }
+.drill-btn-dark { background-color: #1d4ed8; }
+.drill-btn-dark:hover { background-color: #1e3a8a; }
+
+/* Плашка с преимуществами */
+.drilling-features-container {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 3;
+}
+
+.drilling-features-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(40, 40, 40, 0.85);
+    border-radius: 10px 10px 0 0;
+    padding: 20px 30px;
+}
+
+.drilling-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ffffff;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.drilling-feature-item img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* --- НОВЫЙ БЛОК С ФОТО И ТЕКСТОМ --- */
+.drilling-about-section {
+    padding: 80px 0;
+    background-color: #f7f9f7;
+}
+
+.drilling-about-container {
+    display: flex;
+    align-items: stretch;
+    gap: 40px;
+}
+
+.drilling-about-image {
+    flex: 1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.drilling-about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.drilling-about-content {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 50px 45px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.drilling-about-content h2 {
+    margin: 0 0 25px 0;
+    font-size: 28px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    line-height: 1.3;
+    font-weight: bold;
+}
+
+.drilling-about-content p {
+    margin: 0 0 20px 0;
+    font-size: 15px;
+    color: #444;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.drilling-about-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.drilling-about-buttons button {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* --- АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ --- */
+@media (max-width: 900px) {
+    .drilling-hero {
+        padding: 60px 0 40px 0;
+    }
+
+    .drilling-content h1 {
+        font-size: 24px;
+    }
+
+    .drilling-content p {
+        font-size: 14px;
+    }
+
+    .drilling-features-container {
+        position: static;
+        transform: none;
+        margin-top: 40px;
+    }
+
+    .drilling-features-box {
+        flex-direction: row; 
+        flex-wrap: wrap; 
+        justify-content: space-around;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 10px;
+        border-radius: 10px; 
+        width: 100%;
+        box-sizing: border-box;
+        background-color: #2a2a2a !important; 
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    
+    .drilling-feature-item {
+        flex-direction: row; 
+        text-align: left;
+        font-size: 12px; 
+        gap: 8px;
+        color: #ffffff !important; 
+        font-weight: bold !important;
+    }
+    
+    .drilling-feature-item img {
+        width: 22px; 
+        height: 22px;
+        filter: none !important; 
+        opacity: 1 !important;
+    }
+
+    /* Адаптация нового блока */
+    .drilling-about-section {
+        padding: 40px 15px;
+    }
+
+    .drilling-about-container {
+        flex-direction: column;
+    }
+
+    .drilling-about-image {
+        height: 250px; 
+    }
+
+    .drilling-about-content {
+        padding: 30px 20px;
+    }
+
+    .drilling-about-content h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .drilling-about-content p {
+        font-size: 14px;
+    }
+}

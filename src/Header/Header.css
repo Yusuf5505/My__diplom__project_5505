@@ -1,0 +1,245 @@
+.header {
+  width: 100%;
+  background-color: #eff6ff; 
+  padding: 15px 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  overflow-x: hidden;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 50px;
+  height: 50px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ИЗМЕНЕНО ТУТ */
+.blue-text {
+  color: #1a56db; 
+}
+
+.header-services {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.header-info {
+  font-size: 13px;
+  color: #777;
+}
+
+.header-info p {
+  margin-bottom: 5px;
+}
+
+.header-contacts {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.phones {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.phone-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.phone-link:hover {
+  color: #1a56db;
+}
+
+.messengers {
+  display: flex;
+  gap: 8px;
+}
+
+.messenger-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  height: 36px;
+}
+
+.messenger-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain; 
+}
+
+.cta-button {
+  background-color: #1a56db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background-color: #143fa6;
+}
+@media (max-width: 1200px) {
+  .header {
+    padding: 12px 0; 
+  }
+
+  .header-container {
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    gap: 15px; 
+    padding: 0 20px; 
+    box-sizing: border-box;
+  }
+
+  .header-logo {
+    gap: 8px;
+  }
+  
+  .logo-img {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .header-services {
+    display: block; 
+    font-size: 12px; /* Увеличили с 10px до 12px */
+    line-height: 1.3;
+    max-width: 160px; /* Немного расширили блок */
+  }
+
+  .header-info {
+    display: block;
+    font-size: 12px; /* Увеличили с 10px до 12px */
+    line-height: 1.3;
+  }
+
+  .header-contacts {
+    gap: 12px; 
+  }
+
+  .phones {
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .phone-link {
+    font-size: 13px; 
+  }
+
+  .messenger-btn {
+    width: 28px;
+    height: 28px;
+  }
+  
+  .messenger-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .cta-button {
+    padding: 10px 15px; 
+    font-size: 13px; 
+    width: auto; 
+  }
+}
+
+@media (max-width: 1200px) {
+  .nav {
+    padding: 10px 0; 
+  }
+
+  /* Добавляем отступы по бокам для контейнера */
+  .nav-container {
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  /* Центрируем пункты и разрешаем перенос */
+  .nav-list {
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 15px 25px;
+  }
+
+  .nav-list li {
+    flex: initial; 
+  }
+
+  .nav-list a {
+    font-size: 14px; 
+    padding-bottom: 5px;
+  }
+}
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 0;
+    width: 100%;
+  }
+
+  .header-container {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 15px; /* Увеличили отступ, чтобы не прилипало к краю */
+    width: 100%; /* Гарантируем, что контейнер не шире экрана */
+  }
+
+  .header-services, 
+  .header-info {
+    display: none !important; 
+  }
+
+  .header-logo {
+    justify-content: center;
+  }
+
+  .header-contacts {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .phones {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 300px;
+  }
+}

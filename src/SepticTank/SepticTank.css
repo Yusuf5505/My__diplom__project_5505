@@ -1,0 +1,198 @@
+.septic-page {
+    background-color: #f7f9f7;
+}
+
+/* Главный экран */
+.septic-hero {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0 140px 0;
+    color: #ffffff;
+}
+
+.septic-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.septic-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.septic-content h1 {
+    font-size: 34px;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.septic-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    font-family: Arial, sans-serif;
+}
+
+.septic-price {
+    font-size: 18px !important;
+    font-weight: bold;
+    margin-bottom: 30px !important;
+}
+
+/* Мессенджеры */
+.septic-messengers {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.septic-icon-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    transition: opacity 0.3s;
+}
+
+.septic-icon-link:hover {
+    opacity: 0.8;
+}
+
+.septic-icon-link img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* Кнопки */
+.septic-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.septic-btn-light, 
+.septic-btn-dark {
+    width: 400px;
+    max-width: 100%;
+    padding: 15px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* СИНИЕ КНОПКИ */
+.septic-btn-light {
+    background-color: #2563eb;
+}
+.septic-btn-light:hover {
+    background-color: #1d4ed8;
+}
+.septic-btn-dark {
+    background-color: #1d4ed8;
+}
+.septic-btn-dark:hover {
+    background-color: #1e3a8a;
+}
+
+/* Плашка с преимуществами (4 элемента) */
+.septic-features-container {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 3;
+}
+
+.septic-features-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(40, 40, 40, 0.85);
+    border-radius: 10px 10px 0 0;
+    padding: 20px 20px;
+}
+
+.septic-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    max-width: 200px;
+}
+
+.septic-feature-item img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* --- АДАПТАЦИЯ --- */
+@media (max-width: 1100px) {
+    .septic-features-container {
+        position: static;
+        transform: none;
+        margin-top: 40px;
+    }
+    
+    .septic-features-box {
+        flex-wrap: wrap;
+        gap: 20px;
+        border-radius: 10px;
+        background-color: #2a2a2a !important;
+    }
+
+    .septic-feature-item {
+        width: 45%; 
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .septic-hero {
+        padding: 60px 0 40px 0;
+    }
+
+    .septic-content h1 {
+        font-size: 24px;
+    }
+
+    .septic-content p {
+        font-size: 14px;
+    }
+
+    .septic-feature-item {
+        width: 100%; 
+    }
+}

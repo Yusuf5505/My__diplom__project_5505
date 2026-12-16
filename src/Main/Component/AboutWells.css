@@ -1,0 +1,114 @@
+.about-wells-section {
+  padding: 60px 0;
+  background-color: #f7f9f7;
+}
+
+.about-wells-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-wells-image-wrapper {
+  flex: 1;
+}
+
+.about-wells-image {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-wells-content {
+  flex: 1.2;
+}
+
+.about-wells-content h2 {
+  font-size: 28px;
+  color: #1a56db;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-family: Arial, sans-serif;
+  line-height: 1.3;
+}
+
+.about-wells-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+}
+
+.about-wells-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #444;
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+}
+
+.check {
+  color: #1a56db;
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.about-wells-btn {
+  background-color: #1a56db;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.about-wells-btn:hover {
+  background-color: #143fa6;
+}
+@media (max-width: 1100px) {
+  .about-wells-section {
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+  
+  .about-wells-container {
+    gap: 30px; 
+  }
+  
+  .about-wells-content h2 {
+    font-size: 24px; 
+  }
+}
+
+@media (max-width: 900px) {
+  .about-wells-container {
+    flex-direction: column;
+  }
+  
+  .about-wells-image-wrapper, 
+  .about-wells-content {
+    width: 100%; /* Элементы на всю ширину */
+  }
+  
+  .about-wells-list {
+    grid-template-columns: 1fr; /* Список превращаем в одну колонку */
+  }
+   .about-wells-btn {
+    width: 100%; 
+    display: block;
+    text-align: center;
+    box-sizing: border-box; 
+  }
+}

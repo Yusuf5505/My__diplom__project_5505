@@ -1,0 +1,132 @@
+.water-includes-section {
+    padding: 80px 0;
+    background-color: #f7f9f7;
+}
+
+.water-includes-container {
+    display: flex;
+    align-items: stretch;
+    gap: 50px;
+}
+
+
+.water-includes-image {
+    flex: 0.9; 
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.water-includes-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.water-includes-content {
+    flex: 1.1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* УВЕЛИЧИЛИ ЗАГОЛОВОК */
+.water-includes-content h2 {
+    margin: 0 0 30px 0;
+    font-size: 32px; 
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    line-height: 1.3;
+    font-weight: bold;
+}
+
+.water-includes-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px; 
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+}
+
+.water-includes-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 16px; 
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.water-check {
+    color: #1a56db;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+
+.water-includes-note {
+    margin: 0 0 35px 0;
+    font-size: 16px;
+    color: #444;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+.water-includes-btn {
+    align-self: flex-start;
+    background-color: #1a56db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 18px 35px;
+    font-size: 17px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.water-includes-btn:hover {
+    background-color: #143fa6;
+}
+
+/* --- АДАПТАЦИЯ --- */
+@media (max-width: 1000px) {
+    .water-includes-container {
+        flex-direction: column;
+    }
+
+    .water-includes-image {
+        height: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    .water-includes-section {
+        padding: 40px 15px;
+    }
+
+    .water-includes-list {
+        grid-template-columns: 1fr; 
+        gap: 15px;
+    }
+
+    .water-includes-content h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .water-includes-list li {
+        font-size: 15px;
+    }
+
+    .water-includes-btn {
+        width: 100%;
+    }
+}

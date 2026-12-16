@@ -1,0 +1,89 @@
+.drill-prices-section {
+    padding: 60px 0;
+    background-color: #f7f9f7;
+}
+
+.drill-prices-title {
+    font-size: 32px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.drill-table-wrapper {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    margin-bottom: 20px;
+}
+
+.drill-price-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.drill-price-table thead th {
+    background-color: #1a56db;
+    color: white;
+    padding: 18px 25px; /* Сделали отступы как на главной */
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.drill-price-table tbody td {
+    padding: 18px 25px;
+    font-size: 15px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left; /* Выравниваем по левому краю как на главной */
+}
+
+.drill-price-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Убрали синий цвет и жирность, сделали как на главной */
+.td-service {
+    font-weight: 500;
+    width: 30%;
+}
+
+.td-includes {
+    width: 50%;
+    color: #333; 
+}
+
+.td-price {
+    width: 20%;
+    color: #333; /* Цвет как у остального текста */
+    font-weight: normal; /* Убрали жирность */
+}
+
+/* Мобильная версия (карточки) */
+@media (max-width: 900px) {
+    .drill-prices-section { padding: 40px 15px; }
+    .drill-prices-title { font-size: 24px; text-align: center; }
+    .drill-table-wrapper { background: transparent; box-shadow: none; overflow: hidden; }
+
+    .drill-price-table, .drill-price-table thead, .drill-price-table tbody, .drill-price-table th, .drill-price-table td, .drill-price-table tr {
+        display: block; width: 100%;
+    }
+    .drill-price-table thead { display: none; }
+    .drill-price-table tr {
+        background-color: #ffffff; border-radius: 12px; margin-bottom: 15px; padding: 20px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    }
+    .drill-price-table td { border: none; padding: 0; margin-bottom: 10px; }
+    .drill-price-table td:last-child { margin-bottom: 0; }
+
+    .td-service { font-size: 17px; color: #1a56db !important; margin-bottom: 12px; line-height: 1.3; font-weight: bold; }
+    .td-includes::before { content: "Что входит: "; font-weight: bold; color: #333; display: block; margin-bottom: 4px; }
+    .td-includes { font-size: 14px; }
+    .td-price::before { content: "Цена: "; font-weight: bold; color: #333; }
+    .td-price { text-align: left !important; margin-top: 15px; font-size: 16px; color: #1a56db !important; font-weight: bold !important; }
+}

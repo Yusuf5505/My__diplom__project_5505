@@ -1,0 +1,84 @@
+.other-services-section {
+    padding: 60px 0;
+    background-color: #f7f9f7;
+}
+
+.other-services-title {
+    text-align: center;
+    font-size: 34px; 
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 50px; 
+    font-weight: bold;
+}
+
+/* Обертка с линией */
+.other-services-wrapper {
+    border-left: 2px dashed #cbd5e1;
+    padding-left: 60px; 
+    margin-left: 30px; 
+}
+
+/* Сетка */
+.other-services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px 90px; 
+}
+
+/* Карточка */
+.other-service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px; 
+}
+
+/* Квадратик для иконки */
+.other-service-icon {
+    width: 60px; 
+    height: 60px;
+    border: 1px solid #1a56db;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background-color: #ffffff;
+}
+
+.other-service-icon img {
+    width: 28px; 
+    height: 28px;
+    object-fit: contain;
+}
+
+/* Текст */
+.other-service-text h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px; 
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.other-service-text p {
+    margin: 0;
+    font-size: 15px; 
+    color: #555;
+    font-family: Arial, sans-serif;
+    line-height: 1.6; 
+}
+
+/* Для телефонов */
+@media (max-width: 768px) {
+    .other-services-wrapper {
+        border-left: none;
+        padding-left: 0;
+        margin-left: 0;
+    }
+    .other-services-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}

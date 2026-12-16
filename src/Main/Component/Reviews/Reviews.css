@@ -1,0 +1,209 @@
+.reviews-section {
+    padding: 80px 0;
+    background-color: #f7f9f7;
+}
+
+.reviews-intro {
+    max-width: 1000px;
+    margin: 0 auto 70px auto;
+    text-align: center;
+}
+
+.reviews-intro h2 {
+    font-size: 34px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 25px;
+}
+
+.reviews-intro p {
+    font-size: 18px;
+    color: #444;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 70px; /* УВЕЛИЧИЛИ отступ снизу (было 50px) */
+    gap: 40px;
+}
+
+.reviews-title {
+    font-size: 38px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.2;
+    max-width: 400px;
+}
+
+.reviews-stats {
+    display: flex;
+    gap: 50px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    max-width: 160px;
+}
+
+.stat-num {
+    font-size: 40px;
+    font-weight: bold;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 8px;
+}
+
+.stat-desc {
+    font-size: 14px;
+    color: #666;
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+}
+
+/* Слайдер с карточками */
+.reviews-slider-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.reviews-window {
+    overflow: hidden;
+    flex: 1;
+    padding-bottom: 30px;
+    margin-bottom: -30px;
+}
+
+.reviews-track {
+    display: flex;
+    gap: 25px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.review-card {
+    flex: 0 0 calc(33.333% - 16.66px);
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 40px 35px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.review-stars {
+    color: #fbbf24;
+    font-size: 26px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.review-text {
+    font-size: 17px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+.review-author {
+    font-size: 19px;
+    font-weight: bold;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+}
+
+.review-arrow {
+    background: none;
+    border: none;
+    font-size: 60px;
+    color: #1a56db;
+    cursor: pointer;
+    padding: 0 15px;
+    transition: opacity 0.3s ease;
+    flex-shrink: 0;
+}
+
+.review-arrow:hover {
+    opacity: 0.6;
+}
+
+@media (max-width: 1100px) {
+  .reviews-section {
+   
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+
+  .review-arrow {
+    font-size: 40px; 
+  }
+}
+@media (max-width: 768px) {
+  .reviews-section {
+    padding: 40px 15px;
+  }
+
+  .reviews-intro h2 {
+    font-size: 24px;
+  }
+  .reviews-intro p {
+    font-size: 14px;
+  }
+
+  .reviews-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .reviews-title {
+    font-size: 26px;
+    margin: 0;
+  }
+
+  .reviews-stats {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+  
+  .stat-item {
+    max-width: 100%;
+  }
+
+  .reviews-track {
+    gap: 0; 
+  }
+
+  .review-card {
+    flex: 0 0 100%; /* Карточка занимает ровно 100% ширины окна */
+    padding: 30px 25px; 
+  }
+
+  .reviews-slider-container {
+    gap: 10px; 
+  }
+  
+  .review-arrow {
+    font-size: 30px;
+    padding: 0;
+  }
+
+  .review-stars, 
+  .review-text, 
+  .review-author {
+    text-align: center; 
+  }
+}

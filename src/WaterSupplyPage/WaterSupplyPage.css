@@ -1,0 +1,286 @@
+.water-page {
+    background-color: #f7f9f7;
+}
+.water-hero {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0 140px 0; 
+    color: #ffffff;
+}
+
+.water-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.water-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.water-content h1 {
+    font-size: 34px;
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.water-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Мессенджеры */
+.water-messengers {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.water-icon-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    transition: opacity 0.3s;
+}
+
+.water-icon-link:hover {
+    opacity: 0.8;
+}
+
+.water-icon-link img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* Кнопки */
+.water-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.water-btn-light, 
+.water-btn-dark {
+    width: 400px;
+    max-width: 100%;
+    padding: 15px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.water-btn-light {
+    background-color: #2563eb;
+}
+
+.water-btn-light:hover {
+    background-color: #1d4ed8;
+}
+
+.water-btn-dark {
+    background-color: #1d4ed8;
+}
+
+.water-btn-dark:hover {
+    background-color: #1e3a8a;
+}
+
+
+.water-features-container {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 3;
+}
+
+.water-features-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(40, 40, 40, 0.85);
+    border-radius: 10px 10px 0 0;
+    padding: 20px 20px;
+}
+
+.water-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    max-width: 220px;
+}
+
+.water-feature-item img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.water-about-section {
+    padding: 80px 0;
+    background-color: #f7f9f7;
+}
+
+.water-about-container {
+    display: flex;
+    align-items: stretch;
+    gap: 40px;
+}
+
+.water-about-image {
+    flex: 1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.water-about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.water-about-content {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 50px 45px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.water-about-content h2 {
+    margin: 0 0 25px 0;
+    font-size: 28px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    line-height: 1.3;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.water-about-content p {
+    margin: 0 0 20px 0;
+    font-size: 15px;
+    color: #444;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.water-about-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.water-about-buttons .water-btn-light,
+.water-about-buttons .water-btn-dark {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+
+@media (max-width: 1100px) {
+    .water-features-container {
+        position: static;
+        transform: none;
+        margin-top: 40px;
+    }
+    
+    .water-features-box {
+        flex-wrap: wrap;
+        gap: 20px;
+        border-radius: 10px;
+        background-color: #2a2a2a !important;
+    }
+
+    .water-feature-item {
+        width: 45%; 
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 900px) {
+    .water-hero {
+        padding: 60px 0 40px 0;
+    }
+
+    .water-content h1 {
+        font-size: 24px;
+    }
+
+    .water-content p {
+        font-size: 14px;
+    }
+
+    .water-feature-item {
+        width: 100%; 
+    }
+
+    .water-about-section {
+        padding: 40px 15px;
+    }
+
+    .water-about-container {
+        flex-direction: column;
+    }
+
+    .water-about-image {
+        height: 250px;
+    }
+
+    .water-about-content {
+        padding: 30px 20px;
+    }
+
+    .water-about-content h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .water-about-content p {
+        font-size: 14px;
+    }
+}

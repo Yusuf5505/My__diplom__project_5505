@@ -1,0 +1,142 @@
+.cleaning-signs-section {
+    padding: 80px 0;
+    background-color: #f7f9f7;
+}
+
+.signs-container {
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.signs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    flex: 1.2;
+}
+
+.sign-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px 25px; /* Увеличили отступы как на главной */
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+
+.sign-icon-box {
+    width: 50px; 
+    height: 50px;
+    border: 1px solid #1a56db; 
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    background-color: #ffffff; /* БЕЛЫЙ ФОН (было #eff6ff) */
+}
+
+.sign-icon-box img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.sign-text h3 {
+    margin: 0 0 8px 0;
+    font-size: 17px; /* Чуть увеличили шрифт */
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.sign-text p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* Правая большая карточка */
+.signs-main-card {
+    background-color: #eff6ff;
+    border-radius: 16px;
+    padding: 40px 35px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.signs-main-card h2 {
+    margin: 0 0 20px 0;
+    font-size: 26px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    line-height: 1.3;
+    font-weight: bold;
+}
+
+.signs-main-card p {
+    margin: 0 0 15px 0;
+    font-size: 15px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.signs-highlight {
+    font-weight: bold !important;
+    color: #1a56db !important;
+    margin-bottom: 25px !important;
+}
+
+.signs-btn {
+    margin-top: auto;
+    background-color: #1a56db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.signs-btn:hover {
+    background-color: #143fa6;
+}
+
+@media (max-width: 1100px) {
+    .signs-container {
+        flex-direction: column;
+    }
+    .signs-main-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .cleaning-signs-section {
+        padding: 40px 15px;
+    }
+    
+    .signs-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .signs-main-card h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+    
+    .signs-main-card p {
+        font-size: 14px;
+    }
+}

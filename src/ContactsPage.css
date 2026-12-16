@@ -1,0 +1,18 @@
+.contacts-page {
+    padding-top: 60px; /* Отступ от шапки сайта */
+    background-color: #f7f9f7;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 36px;
+    color: #1a56db; 
+    font-family: Arial, sans-serif;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+/* Немного меняем отступ у самого компонента ContactInfo, чтобы не было двойного фона */
+.contacts-page .contact-info-section {
+    padding-top: 0; 
+}

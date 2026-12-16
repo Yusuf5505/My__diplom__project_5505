@@ -1,0 +1,133 @@
+.deep-when-section {
+    padding: 80px 0;
+    background-color: #f7f9f7;
+}
+
+.deep-when-container {
+    display: flex;
+    align-items: center; /* Центрируем по вертикали */
+    gap: 50px;
+}
+
+/* Левая часть */
+.deep-when-image {
+    flex: 1;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.deep-when-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    min-height: 450px;
+}
+
+/* Правая часть */
+.deep-when-content {
+    flex: 1.2; /* Тексту даем чуть больше места */
+}
+
+.deep-when-content h2 {
+    margin: 0 0 20px 0;
+    font-size: 32px;
+    color: #1a56db; /* Синий цвет */
+    font-family: Arial, sans-serif;
+    line-height: 1.3;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.deep-when-desc {
+    margin: 0 0 30px 0;
+    font-size: 15px;
+    color: #444;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Сетка для списка (2 колонки) */
+.deep-when-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 35px 0;
+}
+
+.deep-when-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 15px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+}
+
+/* Синяя галочка */
+.deep-check {
+    color: #1a56db;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+/* Кнопка */
+.deep-when-btn {
+    background-color: #1a56db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 16px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.deep-when-btn:hover {
+    background-color: #143fa6;
+}
+
+/* --- АДАПТАЦИЯ --- */
+@media (max-width: 1000px) {
+    .deep-when-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .deep-when-image {
+        height: 350px;
+    }
+
+    .deep-when-image img {
+        min-height: 100%;
+    }
+
+    .deep-when-content h2 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .deep-when-section {
+        padding: 40px 15px;
+    }
+
+    .deep-when-content h2 {
+        font-size: 24px;
+    }
+
+    .deep-when-list {
+        grid-template-columns: 1fr; 
+    }
+
+    .deep-when-btn {
+        width: 100%; /* Кнопка на всю ширину */
+    }
+}

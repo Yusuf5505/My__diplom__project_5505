@@ -1,0 +1,88 @@
+.cleaning-services-section {
+    padding: 60px 0;
+    background-color: #f7f9f7;
+}
+
+/* Шапка: заголовок слева, текст справа */
+.cleaning-services-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Выравниваем по нижнему краю */
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.cleaning-services-header h2 {
+    margin: 0;
+    font-size: 32px;
+    color: #1a56db; /* Синий цвет */
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.cleaning-services-header p {
+    margin: 0;
+    font-size: 16px;
+    color: #555;
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+}
+
+/* Сетка карточек */
+.cleaning-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Карточка */
+.cleaning-service-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 30px 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    font-size: 15px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 600; /* Делаем текст чуть жирнее, как на макете */
+    display: flex;
+    align-items: center; /* Центрируем текст по вертикали */
+}
+
+/* --- АДАПТАЦИЯ --- */
+@media (max-width: 1000px) {
+    .cleaning-services-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .cleaning-services-grid {
+        grid-template-columns: repeat(2, 1fr); /* На планшетах 2 колонки */
+    }
+}
+
+@media (max-width: 768px) {
+    .cleaning-services-section {
+        padding: 40px 15px;
+    }
+
+    .cleaning-services-header h2 {
+        font-size: 24px;
+    }
+
+    .cleaning-services-header p {
+        font-size: 14px;
+    }
+
+    .cleaning-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cleaning-service-card {
+        padding: 20px;
+        font-size: 14px;
+    }
+}

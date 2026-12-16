@@ -1,0 +1,150 @@
+.drainage-prices-section {
+    padding: 60px 0;
+    background-color: #f7f9f7;
+}
+
+.drainage-prices-title {
+    font-size: 32px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin-bottom: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.drainage-table-wrapper {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    margin-bottom: 20px;
+}
+
+.drainage-price-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.drainage-price-table thead th {
+    background-color: #1a56db;
+    color: white;
+    padding: 18px 20px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.drainage-price-table tbody td {
+    padding: 18px 20px;
+    font-size: 15px;
+    color: #333;
+    font-family: Arial, sans-serif;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.drainage-price-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.td-service {
+    font-weight: 500;
+    width: 35%;
+}
+
+.td-includes {
+    width: 45%;
+    color: #555 !important;
+}
+
+
+.td-price {
+    width: 20%;
+    text-align: right;
+    font-weight: normal;
+    color: #333 !important;
+}
+
+@media (max-width: 900px) {
+    .drainage-prices-section {
+        padding: 40px 15px;
+    }
+
+    .drainage-prices-title {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .drainage-table-wrapper {
+        background: transparent;
+        box-shadow: none;
+        overflow: hidden;
+    }
+
+    .drainage-price-table, 
+    .drainage-price-table thead, 
+    .drainage-price-table tbody, 
+    .drainage-price-table th, 
+    .drainage-price-table td, 
+    .drainage-price-table tr {
+        display: block;
+        width: 100%;
+    }
+
+    .drainage-price-table thead {
+        display: none;
+    }
+
+    .drainage-price-table tr {
+        background-color: #ffffff;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        padding: 20px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    }
+
+    .drainage-price-table td {
+        border: none;
+        padding: 0;
+        margin-bottom: 10px;
+    }
+
+    .drainage-price-table td:last-child {
+        margin-bottom: 0;
+    }
+
+    .td-service {
+        font-size: 17px;
+        color: #1a56db !important;
+        margin-bottom: 12px;
+        line-height: 1.3;
+        font-weight: bold;
+    }
+
+    .td-includes::before {
+        content: "Объём: ";
+        font-weight: bold;
+        color: #333;
+        display: block;
+        margin-bottom: 4px;
+    }
+
+    .td-includes {
+        font-size: 14px;
+    }
+
+    .td-price::before {
+        content: "Цена: ";
+        font-weight: bold;
+        color: #333;
+    }
+
+
+    .td-price {
+        text-align: left !important;
+        margin-top: 15px;
+        font-size: 15px;
+        color: #333 !important;
+        font-weight: normal !important;
+    }
+}

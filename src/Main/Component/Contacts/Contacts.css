@@ -1,0 +1,90 @@
+.contacts-section {
+   
+    padding: 90px 0; 
+    
+    /* СИНИЙ ГРАДИЕНТ: слева нежно-голубой, справа белый */
+    background: linear-gradient(to right, #dbeafe 0%, #ffffff 100%);
+}
+
+.contacts-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.contacts-title {
+    font-size: 38px; 
+    color: #1a56db; 
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.contacts-desc {
+    font-size: 18px; 
+    color: #444;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 900px;
+}
+
+.contacts-links {
+    display: flex;
+    gap: 20px; 
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; 
+    
+    background-color: #ffffff;
+    padding: 15px 25px; 
+    border-radius: 10px;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.contact-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* Главная кнопка */
+.contacts-main-btn {
+    background-color: #1a56db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 18px 50px; 
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 15px rgba(26, 86, 219, 0.3); 
+}
+
+.contacts-main-btn:hover {
+    background-color: #143fa6;
+    transform: translateY(-2px); 
+}

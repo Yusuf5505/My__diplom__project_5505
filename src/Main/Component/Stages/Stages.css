@@ -1,0 +1,61 @@
+.stages-section {
+    padding: 40px 0;
+    background-color: #f7f9f7;
+}
+
+.stages-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 50px 60px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.stages-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 28px;
+    color: #1a56db;
+    font-family: Arial, sans-serif;
+    margin: 0 0 30px 0;
+    font-weight: bold;
+}
+
+.stages-line {
+    display: block;
+    width: 40px;
+    height: 3px;
+    background-color: #1a56db;
+    border-radius: 2px;
+}
+
+.stages-text p {
+    font-size: 17px;
+    color: #444; /* Вернули ваш любимый серый цвет */
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    margin: 0 0 25px 0;
+    text-align: justify;
+}
+
+.stages-text p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 1100px) {
+  .stages-section {
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+  }
+
+  .stages-card {
+    padding: 40px 45px; 
+  }
+}
+
+@media (max-width: 900px) {
+  .stages-text p {
+    text-align: left; /* Выравнивание по левому краю для мобильных */
+  }
+}
